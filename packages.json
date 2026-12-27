@@ -150,5 +150,13 @@
   {
     "package": "ggsegYan",
     "url": "https://github.com/ggsegverse/ggsegYan"
+  },
+  {
+    "package": "ggsegBrainstem",
+    "url": "https://github.com/ggsegverse/ggsegBrainstem"
+  },
+  {
+    "package": "ggsegPandora",
+    "url": "https://github.com/ggsegverse/ggsegPandora"
   }
 ]
