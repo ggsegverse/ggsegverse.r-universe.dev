@@ -61,7 +61,7 @@
   },
   {
     "package": "ggsegAAL",
-    "url": "https://github.com/ggsegverse/ggsegAal"
+    "url": "https://github.com/lemaitreh/ggsegAal"
   },
   {
     "package": "ggsegIca",
@@ -102,5 +102,53 @@
   {
     "package": "ggsegAtlasTrack",
     "url": "https://github.com/ggsegverse/ggsegAtlasTrack"
+  },
+  {
+    "package": "ggsegCIT168",
+    "url": "https://github.com/ggsegverse/ggsegCIT168"
+  },
+  {
+    "package": "ggsegCraddock",
+    "url": "https://github.com/ggsegverse/ggsegCraddock"
+  },
+  {
+    "package": "ggsegHammersmith",
+    "url": "https://github.com/ggsegverse/ggsegHammersmith"
+  },
+  {
+    "package": "ggsegJulich",
+    "url": "https://github.com/ggsegverse/ggsegJulich"
+  },
+  {
+    "package": "ggsegKong",
+    "url": "https://github.com/ggsegverse/ggsegKong"
+  },
+  {
+    "package": "ggsegMars",
+    "url": "https://github.com/ggsegverse/ggsegMars"
+  },
+  {
+    "package": "ggsegMcalt",
+    "url": "https://github.com/ggsegverse/ggsegMcalt"
+  },
+  {
+    "package": "ggsegMelbourne",
+    "url": "https://github.com/ggsegverse/ggsegMelbourne"
+  },
+  {
+    "package": "ggsegNspn500",
+    "url": "https://github.com/ggsegverse/ggsegNspn500"
+  },
+  {
+    "package": "ggsegShen",
+    "url": "https://github.com/ggsegverse/ggsegShen"
+  },
+  {
+    "package": "ggsegThalamus",
+    "url": "https://github.com/ggsegverse/ggsegThalamus"
+  },
+  {
+    "package": "ggsegYan",
+    "url": "https://github.com/ggsegverse/ggsegYan"
   }
 ]
