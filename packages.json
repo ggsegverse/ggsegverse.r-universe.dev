@@ -8,6 +8,10 @@
     "url": "https://github.com/ggsegverse/ggseg.meshes"
   },
   {
+    "package": "ggseg.schematics",
+    "url": "https://github.com/ggsegverse/ggseg.schematics"
+  },
+  {
     "package": "ggseg",
     "url": "https://github.com/ggsegverse/ggseg"
   },
